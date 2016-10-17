@@ -1,6 +1,18 @@
 # Installing Ubuntu
 You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/14.04/installation-guide/) The Ubuntu 14.04 ISO image may be downloaded from the [Ubuntu website](http://www.ubuntu.com/download/alternative-downloads).
 
+## 32-bit or 64-bit?
+The development environment supports both 32-bit and 64-bit systems.  Which
+to use is based on whether your CPU supports 64-bit and whether you're
+installing in a Virtual Machine.
+
+If you're replacing the OS on a computer, [determine whether or not your CPU
+supports 64-bit](http://www.computerhope.com/issues/ch001121.htm).  Either way,
+the 32-bit Ubuntu installation should work if you are unsure.
+
+For virtual machines, you can choose either 32-bit or 64-bit when setting up
+your VM.  Make sure you download the corresponding iso image for installation.
+
 # Launching the Terminal Window
 The terminal window gives you access to the command line prompt,
 represented by the `$` symbol in our examples. The command line is used to
