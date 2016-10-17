@@ -33,10 +33,16 @@ DESCRIPTION
        which supports a wide range of audio formats (including mp3  and  ogg).
 ...
 ```
-# Individual vs Shared Accounts
-We recommend separate individual accounts for users for security reasons and to avoid conflicts.
+# Multiple Developers Sharing a Computer
+If multiple developers are using a single computer, we recommend separate
+individual accounts for users for security reasons and to avoid conflicts.
+Sharing a user account is possible, but requires special care.
 
 In the following examples, replace `<username>` with a unique user name for the developer.  The `sudo` command allows you to run a command as a privileged user.
+
+## Creating a User Account
+If you have sudo capability, creating an individual account is the recommended
+approach.
 
 To add a user:
 
@@ -44,12 +50,17 @@ To add a user:
 $ sudo adduser <username>
 ```
 
-However, in certain restrictive (secure???) settings, it is possible to share a single account for multiple developers.  In the case of multiple users using a single account, create sub directories for each user:  
+## Sharing a User Account
+If you do not have sudo capability or if you do not want to manage multiple
+user accounts, you can use a single account for multiple developers.  Each
+developer must perform their development in their own directory.
+
+For initial setup, create sub directories for each user (the `~` is a short cut for the home directory of the current user):  
 ```
 $ mkdir ~/<username>
 ```
 
-Each user must work under their own directory tree when logging into the shared account:
+When logging in, each user should do their work in their own directory:
 
 ```
 $ cd <username>
