@@ -1,13 +1,23 @@
 # Installing Ubuntu
 You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/14.04/installation-guide/) The Ubuntu 14.04 ISO image may be downloaded from the [Ubuntu website](http://www.ubuntu.com/download/alternative-downloads).
 
+# Launching the Terminal Window
+Launch a terminal window to give you access to the command line prompt,
+represented by the `$` symbol in our examples. The command line is used to
+run all the commands in this tutorial, for system commands, and for development.
+
+To launch a command line terminal, click on the top left icon
+in the Ubuntu application dock and type "terminal" in the search field.
+Click on the "Terminal" icon in the search results to launch a terminal.
+Alternatively, you may drag the Terminal icon onto the dock for quick access.
+
 # Learning The Linux Command Line
 
 [The Linux Command Reference](https://files.fosswire.com/2007/08/fwunixref.pdf) is a good start to learning the Linux command line.  Take a look at [this site](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) for links to more Linux quick references.
 
 
 The `apropos` and `man` commands are useful for learning what commands you can
-run and what those commands do.  The `$` symbol in our examples indicates the command line prompt.
+run and what those commands do.  
 
 To find out about programs that have to do with music, use the `apropos`
 command:
