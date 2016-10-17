@@ -2,11 +2,11 @@
 You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/14.04/installation-guide/) The Ubuntu 14.04 ISO image may be downloaded from the [Ubuntu website](http://www.ubuntu.com/download/alternative-downloads).
 
 # Launching the Terminal Window
-Launch a terminal window to give you access to the command line prompt,
+The terminal window gives you access to the command line prompt,
 represented by the `$` symbol in our examples. The command line is used to
 run all the commands in this tutorial, for system commands, and for development.
 
-To launch a command line terminal, click on the top left icon
+To launch a Terminal, click on the top left icon
 in the Ubuntu application dock and type "terminal" in the search field.
 Click on the "Terminal" icon in the search results to launch a terminal.
 Alternatively, you may drag the Terminal icon onto the dock for quick access.
