@@ -50,6 +50,9 @@ To add a user:
 $ sudo adduser <username>
 ```
 
+Input the requested information when prompted.  The user should then be able to
+log into the computer using `<username>`.
+
 ## Sharing a User Account
 If you do not have sudo capability or if you do not want to manage multiple
 user accounts, you can use a single account for multiple developers.  Each
