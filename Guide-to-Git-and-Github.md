@@ -22,4 +22,4 @@ $ git clone https://github.com/<username>/jumpstart
 ```
 
 # Branches
-Each project has a `master` branch and a `dev` branch.  Most of the time, 
+Each project has a `master` branch and a `dev` branch.  Development should normally be on `dev` or a personal branch.  When changes are ready to be released, they are then merged into master.
