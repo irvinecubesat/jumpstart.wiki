@@ -1,5 +1,5 @@
 # Installing Ubuntu
-You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/14.04/installation-guide/) The Ubuntu 14.04 ISO image may be downloaded from the [Ubuntu website](http://www.ubuntu.com/download/alternative-downloads).
+You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/16.04/installation-guide/) The Ubuntu ISO image may be downloaded from the [Ubuntu desktop download location](https://www.ubuntu.com/download/desktop).
 
 ## 32-bit or 64-bit?
 The development environment supports both 32-bit and 64-bit systems.  Which
