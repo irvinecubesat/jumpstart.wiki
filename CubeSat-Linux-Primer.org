@@ -62,6 +62,23 @@ DESCRIPTION
        which supports a wide range of audio formats (including mp3  and  ogg).
 ...
 ```
+
+## bash Key Bindings
+These key bindings allow you to move quickly around the bash shell without lifting your fingers from the keyboard.
+
+The `C` in the key binding column represents the Control key.
+
+| Key | Description |
+|------------------|------------------------------------|
+|C-f or Right Arrow| Move cursor forwards (to the right)|
+|C-b or Left Arrow| Move cursor backwards (to the left)|
+|C-n or Down Arrow| Move to the next item in your command line history|
+|C-p or Up Arrow| Move to the previous item in your command line history|
+|C-a | Jump to the beginning of the line|
+|C-e | Jump to the beginning of the line|
+|C-u | Erase everything from your cursor to the beginning of the line|
+
+
 # Multiple Developers Sharing a Computer
 If multiple developers are using a single computer, we recommend separate
 individual accounts for users for security reasons and to avoid conflicts.
