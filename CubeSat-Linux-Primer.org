@@ -1,5 +1,5 @@
 * Installing Ubuntu
-You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/16.04/installation-guide/) The Ubuntu ISO image may be downloaded from the [Ubuntu desktop download location](https://www.ubuntu.com/download/desktop).
+You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [[https://www.virtualbox.org][VirtualBox]].  Follow the [[https://help.ubuntu.com/16.04/installation-guide/][instructions for installation]]( The Ubuntu ISO image may be downloaded from the [[https://www.ubuntu.com/download/desktop][Ubuntu desktop download location]].
 
 ** 32-bit or 64-bit?
 The development environment supports both 32-bit and 64-bit systems.  Which
@@ -7,14 +7,14 @@ to use is based on whether your CPU supports 64-bit and whether you're
 installing in a Virtual Machine.  32-bit distributions are getting phased out,
 so the best bet is to install a 64-bit system.
 
-If you're replacing the OS on a computer, [determine whether or not your CPU
-supports 64-bit](http://www.computerhope.com/issues/ch001121.htm).  Either way,
+If you're replacing the OS on a computer, [[http://www.computerhope.com/issues/ch001121.htm][determine whether or not your CPU
+supports 64-bit]].  Either way,
 the 32-bit Ubuntu 14.04 installation should work if you are unsure.
 
 For virtual machines, you can choose either 32-bit or 64-bit when setting up
 your VM.  Make sure you download the corresponding iso image for installation.
 
-You will want to [install the 32-bit compatibility libraries](https://blog.teststation.org/ubuntu/2016/05/12/installing-32-bit-software-on-ubuntu-16.04/) so you can run 
+You will want to [[https://blog.teststation.org/ubuntu/2016/05/12/installing-32-bit-software-on-ubuntu-16.04/][install the 32-bit compatibility libraries]] so you can run 
 programs compiled for a 32-bit system.
 
 ** First things to do
@@ -32,7 +32,7 @@ Alternatively, you may drag the Terminal icon onto the dock for quick access.
 
 * Learning The Linux Command Line
 
-[The Linux Command Reference](https://files.fosswire.com/2007/08/fwunixref.pdf) is a good start to learning the Linux command line.  Take a look at [this site](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) for links to more Linux quick references.
+[[https://files.fosswire.com/2007/08/fwunixref.pdf][The Linux Command Reference]] is a good start to learning the Linux command line.  Take a look at [[https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets)][this quick reference]] for links to more Linux quick references.
 
 
 The `apropos` and `man` commands are useful for learning what commands you can
