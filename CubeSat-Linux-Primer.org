@@ -1,7 +1,7 @@
-# Installing Ubuntu
+* Installing Ubuntu
 You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [VirtualBox](https://www.virtualbox.org/).  Follow the [instructions for installation](https://help.ubuntu.com/16.04/installation-guide/) The Ubuntu ISO image may be downloaded from the [Ubuntu desktop download location](https://www.ubuntu.com/download/desktop).
 
-## 32-bit or 64-bit?
+** 32-bit or 64-bit?
 The development environment supports both 32-bit and 64-bit systems.  Which
 to use is based on whether your CPU supports 64-bit and whether you're
 installing in a Virtual Machine.  32-bit distributions are getting phased out,
@@ -17,10 +17,10 @@ your VM.  Make sure you download the corresponding iso image for installation.
 You will want to [install the 32-bit compatibility libraries](https://blog.teststation.org/ubuntu/2016/05/12/installing-32-bit-software-on-ubuntu-16.04/) so you can run 
 programs compiled for a 32-bit system.
 
-## First things to do
+** First things to do
 1. Replace the slow window manager
 
-# Launching the Terminal Window
+* Launching the Terminal Window
 The terminal window gives you access to the command line prompt,
 represented by the `$` symbol in our examples. The command line is used to
 run all the commands in this tutorial, for system commands, and for development.
@@ -30,7 +30,7 @@ in the Ubuntu application dock and type "terminal" in the search field.
 Click on the "Terminal" icon in the search results to launch a terminal.
 Alternatively, you may drag the Terminal icon onto the dock for quick access.
 
-# Learning The Linux Command Line
+* Learning The Linux Command Line
 
 [The Linux Command Reference](https://files.fosswire.com/2007/08/fwunixref.pdf) is a good start to learning the Linux command line.  Take a look at [this site](https://www.nixtutor.com/linux/all-the-best-linux-cheat-sheets/) for links to more Linux quick references.
 
@@ -99,7 +99,7 @@ $ sudo adduser <username>
 Input the requested information when prompted.  The user should then be able to
 log into the computer using `<username>`.
 
-## Sharing a User Account
+** Sharing a User Account
 If you do not have sudo capability or if you do not want to manage multiple
 user accounts, you can use a single account for multiple developers.  Each
 developer must perform their development in their own directory.
