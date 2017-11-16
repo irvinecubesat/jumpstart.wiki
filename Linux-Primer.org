@@ -72,7 +72,7 @@ DESCRIPTION
 ...
 ```
 
-## bash Key Bindings
+** bash Key Bindings
 These key bindings allow you to move quickly around the bash shell without lifting your fingers from the keyboard.
 
 The `C` in the key binding column represents the Control key.
@@ -86,6 +86,7 @@ The `C` in the key binding column represents the Control key.
 |C-a | Jump to the beginning of the line|
 |C-e | Jump to the beginning of the line|
 |C-u | Erase everything from your cursor to the beginning of the line|
+|Tab | Command completion.  Start typing a command and press Tab to see possible completions|
 
 
 # Multiple Developers Sharing a Computer
@@ -123,6 +124,11 @@ When logging in, each user should do their work in their own directory:
 ```
 $ cd <username>
 ```
-Be sure to follow the shared account instructions in the git version control section of the Jump Start project.
+
+When using a shared account for git development, be sure to set your user and email prior to making commits.
+```
+git config user.name "User Name"
+git config user.email "UserEmail@Host"
+```
 
 
