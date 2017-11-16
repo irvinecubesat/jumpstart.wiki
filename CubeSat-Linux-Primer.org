@@ -1,5 +1,5 @@
 * Installing Ubuntu
-You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [[https://www.virtualbox.org][VirtualBox]].  Follow the [[https://help.ubuntu.com/16.04/installation-guide/][instructions for installation]]( The Ubuntu ISO image may be downloaded from the [[https://www.ubuntu.com/download/desktop][Ubuntu desktop download location]].
+You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [[https://www.virtualbox.org][VirtualBox]].  Follow the [[https://help.ubuntu.com/16.04/installation-guide/][instructions for installation]]. The Ubuntu ISO image may be downloaded from the [[https://www.ubuntu.com/download/desktop][Ubuntu desktop download location]].
 
 ** 32-bit or 64-bit?
 The development environment supports both 32-bit and 64-bit systems.  Which
@@ -14,11 +14,21 @@ the 32-bit Ubuntu 14.04 installation should work if you are unsure.
 For virtual machines, you can choose either 32-bit or 64-bit when setting up
 your VM.  Make sure you download the corresponding iso image for installation.
 
-You will want to [[https://blog.teststation.org/ubuntu/2016/05/12/installing-32-bit-software-on-ubuntu-16.04/][install the 32-bit compatibility libraries]] so you can run 
+You will want to [[https://blog.teststation.org/ubuntu/2016/05/12/installing-32-bit-software-on-ubuntu-16.04/][install the 32-bit compatibility 
+libraries]] so you can run 
 programs compiled for a 32-bit system.
 
-** First things to do
-1. Replace the slow window manager
+** Window Managers
+If you're running in VM or on an older system, you want to minimize the processing needed on your system.  Replace the slow window manager with [[https://www.howtogeek.com/163154/linux-users-have-a-choice-8-linux-desktop-environments/][a different window manager]].  Try a few out and see what you prefer.  Don't worry, you can select your window manager when you log in so you are not stuck with the one you install.
+
+*** Fluxbox
+fluxbox is a barebones window manager that supports different workspaces.   
+
+```
+sudo apt-get install fluxbox
+```
+To use your new window manager, log out of the system, then in the log in screen select the new window manager by clicking on the icon to the right of your login name.
+ 
 
 * Launching the Terminal Window
 The terminal window gives you access to the command line prompt,
