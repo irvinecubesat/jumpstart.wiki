@@ -4,14 +4,21 @@ You may install Ubuntu on a new/repurposed PC or running in a virtual guest in [
 ## 32-bit or 64-bit?
 The development environment supports both 32-bit and 64-bit systems.  Which
 to use is based on whether your CPU supports 64-bit and whether you're
-installing in a Virtual Machine.
+installing in a Virtual Machine.  32-bit distributions are getting phased out,
+so the best bet is to install a 64-bit system.
 
 If you're replacing the OS on a computer, [determine whether or not your CPU
 supports 64-bit](http://www.computerhope.com/issues/ch001121.htm).  Either way,
-the 32-bit Ubuntu installation should work if you are unsure.
+the 32-bit Ubuntu 14.04 installation should work if you are unsure.
 
 For virtual machines, you can choose either 32-bit or 64-bit when setting up
 your VM.  Make sure you download the corresponding iso image for installation.
+
+You will want to [install the 32-bit compatibility libraries](https://blog.teststation.org/ubuntu/2016/05/12/installing-32-bit-software-on-ubuntu-16.04/) so you can run 
+programs compiled for a 32-bit system.
+
+## First things to do
+1. Replace the slow window manager
 
 # Launching the Terminal Window
 The terminal window gives you access to the command line prompt,
