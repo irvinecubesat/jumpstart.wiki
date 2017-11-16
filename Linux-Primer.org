@@ -96,7 +96,7 @@ Sharing a user account is possible, but requires special care.
 
 In the following examples, replace `<username>` with a unique user name for the developer.  The `sudo` command allows you to run a command as a privileged user.
 
-## Creating a User Account
+** Creating a User Account
 If you have sudo capability, creating an individual account is the recommended
 approach.
 
